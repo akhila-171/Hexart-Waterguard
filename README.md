@@ -17,6 +17,3 @@ An interactive dashboard will present water-change maps, flood analysis, histori
 
 #Technology used
 Python, Google Earth Engine, Sentinel-1 SAR imagery, Sentinel-2 satellite imagery, NDWI, geospatial analysis, CHIRPS rainfall datasets, Digital Elevation Models (DEM), ESA WorldCover, NumPy, Pandas, GeoPandas, Rasterio, QGIS, Folium and Streamlit.
-
- 
-Also, the application page contains an intellectual-property and usage-rights clause. Make sure your team understands its terms before agreeing to the commitments.
